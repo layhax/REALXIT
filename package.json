@@ -1,0 +1,17 @@
+{
+  "name": "mush-report-bot-railway-puppeteer",
+  "version": "1.0.0",
+  "description": "Bot Discord para denúncias no fórum MushMC usando Puppeteer no Railway.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "discord.js": "^14.15.0",
+    "dotenv": "^16.4.0",
+    "puppeteer": "^23.11.1",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
